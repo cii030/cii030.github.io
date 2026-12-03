@@ -1,3 +1,51 @@
+/* Minimal Light's navy headings, neutral prose and blue links.
+ * The academic theme's switch updates body.dark, including on mobile. */
+body {
+  --theme: #fff;
+  --entry: #fff;
+  --primary: #043361;
+  --content: #465563;
+  --secondary: #536678;
+  --tertiary: #cedce6;
+  --border: #dbe4eb;
+  --code-bg: #f4f7fa;
+  --code-block-bg: #172b40;
+  --link-color: #006699;
+  color: var(--content);
+  color-scheme: light;
+}
+
+body.dark {
+  --theme: #162638;
+  --entry: #1d3146;
+  --primary: #c3e2fa;
+  --content: #d3dfe8;
+  --secondary: #adc0d0;
+  --tertiary: #405971;
+  --border: #344c63;
+  --code-bg: #21364c;
+  --code-block-bg: #101e2e;
+  --link-color: #72c8f0;
+  color-scheme: dark;
+}
+
+body.list {
+  background: var(--code-bg);
+}
+
+body.dark.list {
+  background: var(--theme);
+}
+
+.about-content a,
+.news-content a,
+.experience-description a,
+.publication-description a,
+.profile-email a,
+.home-section .full-list-link {
+  color: var(--link-color);
+}
+
 .publications-legend {
   margin: 0 0 0.8rem;
   color: var(--secondary);
