@@ -36,7 +36,8 @@ params:
       - period: "Nov. 2024 – Dec. 2026"
         description: "**Research Intern**, iFLYTEK, Hefei. Working on large language model post-training."
     awards:
-      - name: "Soochow University Outstanding Graduate"
+      - year: "2025"
+        name: "Soochow University Outstanding Graduate"
       - year: "2022–23"
         name: "Soochow University Merit Student"
       - year: "2022–23"
