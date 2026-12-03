@@ -83,6 +83,24 @@
   </section>
   {{- end }}
 
+  {{- $newsPage := site.GetPage "news" }}
+  {{- $news := $newsPage.Pages }}
+  {{- if $news }}
+  <section id="news" class="home-section">
+    <h2>Latest News
+      {{- if $newsPage }}<a href="{{ $newsPage.Permalink }}" class="full-list-link">[Full List]</a>{{- end }}
+    </h2>
+    <div class="home-list">
+      {{- range first 5 $news }}
+      <div class="home-item">
+        <span class="news-date">{{ .Date.Format "2006-01-02" }}</span>
+        <span class="news-content">{{ .Summary }}</span>
+      </div>
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+
   {{- $pubsPage := site.GetPage "pubs" }}
   {{- $pubs := $pubsPage.Pages }}
   {{- $selectedPubs := where $pubs "Params.selected" true }}
@@ -100,24 +118,6 @@
     <div class="home-list">
       {{- range $selectedPubs }}
       {{- partial "publication_item.html" (dict "page" . "show_preview" true "show_description" true "show_links" true) -}}
-      {{- end }}
-    </div>
-  </section>
-  {{- end }}
-
-  {{- $newsPage := site.GetPage "news" }}
-  {{- $news := $newsPage.Pages }}
-  {{- if $news }}
-  <section id="news" class="home-section">
-    <h2>Latest News
-      {{- if $newsPage }}<a href="{{ $newsPage.Permalink }}" class="full-list-link">[Full List]</a>{{- end }}
-    </h2>
-    <div class="home-list">
-      {{- range first 5 $news }}
-      <div class="home-item">
-        <span class="news-date">{{ .Date.Format "2006-01-02" }}</span>
-        <span class="news-content">{{ .Summary }}</span>
-      </div>
       {{- end }}
     </div>
   </section>
@@ -185,11 +185,11 @@
           {{- if site.GetPage "about" }}
           <li><a href="#about">About Me</a></li>
           {{- end }}
-          {{- if where (site.GetPage "pubs").Pages "Params.selected" true }}
-          <li><a href="#publications">Publications</a></li>
-          {{- end }}
           {{- if (site.GetPage "news").Pages }}
           <li><a href="#news">Latest News</a></li>
+          {{- end }}
+          {{- if where (site.GetPage "pubs").Pages "Params.selected" true }}
+          <li><a href="#publications">Publications</a></li>
           {{- end }}
           {{- if site.Params.profileMode.education }}
           <li><a href="#education">Education</a></li>
