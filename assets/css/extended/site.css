@@ -46,6 +46,13 @@ body.dark.list {
   color: var(--link-color);
 }
 
+#awards .award-year {
+  flex: 0 0 8ch;
+  width: 8ch;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
 #internships .experience-period {
   width: auto;
   flex: 0 0 auto;

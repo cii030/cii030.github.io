@@ -38,9 +38,9 @@ params:
     awards:
       - year: "2025"
         name: "Soochow University Outstanding Graduate"
-      - year: "2022–23"
+      - year: "2022, 23"
         name: "Soochow University Merit Student"
-      - year: "2022–23"
+      - year: "2022, 23"
         name: "Soochow University Grand Prize Scholarship (top 4%)"
 
   socialIcons:
