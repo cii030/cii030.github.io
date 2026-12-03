@@ -46,6 +46,12 @@ body.dark.list {
   color: var(--link-color);
 }
 
+#internships .experience-period {
+  width: auto;
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
 .publications-legend {
   margin: 0 0 0.8rem;
   color: var(--secondary);
