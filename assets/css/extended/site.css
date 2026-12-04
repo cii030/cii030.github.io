@@ -37,6 +37,11 @@ body.dark.list {
   background: var(--theme);
 }
 
+.about-content > ul {
+  padding-inline-start: 0;
+  list-style-position: inside;
+}
+
 .about-content a,
 .news-content a,
 .experience-description a,
