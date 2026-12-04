@@ -34,7 +34,7 @@ params:
         description: "**B.Eng.**, School of Future Science and Engineering, Soochow University."
     internships:
       - period: "Nov. 2024 – Dec. 2026"
-        description: "**Research Intern**, SuperBrain Group, iFLYTEK, Hefei. I work on LLM post-training with my mentor, Zhenrong Zhang."
+        description: "**Research Intern**, SuperBrain, iFLYTEK, Hefei. I work on LLM post-training with my mentor, Zhenrong Zhang."
     awards:
       - year: "2025"
         name: "Soochow University Outstanding Graduate"
