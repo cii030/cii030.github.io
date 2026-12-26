@@ -26,11 +26,42 @@ body.list {
 
 .about-content a,
 .news-content a,
-.experience-description a,
+.exp-list a,
+.exp-sub a,
 .publication-description a,
 .profile-email a,
 .home-section .full-list-link {
   color: var(--link-color);
+}
+
+.exp-list {
+  padding-left: 1.4rem;
+  margin: 0.6rem 0;
+}
+
+.exp-list > li {
+  margin: 0.45rem 0;
+  line-height: 1.45;
+}
+
+.exp-logo {
+  display: inline-block;
+  width: auto;
+  height: 1.5em;
+  vertical-align: -0.25em;
+  margin: 0 0.25rem;
+}
+
+.exp-sub {
+  list-style: circle;
+  margin: 0.1rem 0 0 0.9rem;
+  padding-left: 1rem;
+  font-size: 0.92rem;
+}
+
+.exp-sub li {
+  margin: 0.1rem 0;
+  line-height: 1.45;
 }
 
 #awards .award-year {
@@ -38,12 +69,6 @@ body.list {
   width: 8ch;
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
-}
-
-#internships .experience-period {
-  width: auto;
-  flex: 0 0 auto;
-  white-space: nowrap;
 }
 
 .publications-legend {

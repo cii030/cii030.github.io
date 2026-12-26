@@ -30,12 +30,29 @@ params:
     email: "wufei0422@126.com"
     education:
       - period: "2025 – Present"
-        description: "**M.S. Student**, School of Artificial Intelligence and Data Science, University of Science and Technology of China."
+        organization: "University of Science and Technology of China"
+        url: "https://www.ustc.edu.cn/"
+        logo: "images/logos/ustc.png"
+        logo_alt: "USTC emblem"
+        details:
+          - "**M.S. Student**, [School of Artificial Intelligence and Data Science](https://saids.ustc.edu.cn/main.htm). Advisor: Prof. [Jun Du](https://sprateam-ustc.github.io/)."
       - period: "2021 – 2025"
-        description: "**B.Eng.**, School of Future Science and Engineering, Soochow University."
+        organization: "Soochow University"
+        url: "https://www.suda.edu.cn/"
+        logo: "images/logos/soochow.png"
+        logo_alt: "Soochow University emblem"
+        details:
+          - "**B.Eng.**, School of Future Science and Engineering."
     internships:
       - period: "Nov. 2024 – Dec. 2026"
-        description: "**Research Intern**, SuperBrain, iFLYTEK, Hefei. I work on LLM post-training with my mentor, [Zhenrong Zhang](https://scholar.google.com/citations?user=1PQFwPAAAAAJ&hl=zh-CN)."
+        organization: "iFLYTEK"
+        url: "https://www.iflytek.com/"
+        logo: "images/logos/iflytek.png"
+        logo_alt: "iFLYTEK logo"
+        team: "SuperBrain"
+        details:
+          - "**Research Intern**, Hefei. I work on LLM post-training."
+          - "Mentor: [Zhenrong Zhang](https://scholar.google.com/citations?user=1PQFwPAAAAAJ&hl=zh-CN)."
     awards:
       - year: "2025"
         name: "Soochow University Outstanding Graduate"

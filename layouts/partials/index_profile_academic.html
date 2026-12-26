@@ -126,36 +126,50 @@
   {{- if site.Params.profileMode.education }}
   <section id="education" class="home-section">
     <h2><span aria-hidden="true">📖</span> Education</h2>
-    <div class="home-list">
+    <ul class="exp-list">
       {{- range site.Params.profileMode.education }}
-      <div class="home-item">
-        <div class="experience-details">
-          {{- if .description }}
-          <p class="experience-description">{{ .description | markdownify }}</p>
+      {{- $item := . }}
+      <li>
+        <strong>{{ .period }}</strong> |
+        {{- with .logo }}
+        <img class="exp-logo" src="{{ . | relURL }}" alt="{{ $item.logo_alt | default "" }}">
+        {{- end }}
+        <a href="{{ .url }}" target="_blank" rel="noopener">{{ .organization }}</a>.
+        {{- with .details }}
+        <ul class="exp-sub">
+          {{- range . }}
+          <li>{{ . | markdownify }}</li>
           {{- end }}
-        </div>
-        <div class="experience-period">{{ .period }}</div>
-      </div>
+        </ul>
+        {{- end }}
+      </li>
       {{- end }}
-    </div>
+    </ul>
   </section>
   {{- end }}
 
   {{- if site.Params.profileMode.internships }}
   <section id="internships" class="home-section">
     <h2><span aria-hidden="true">💻</span> Internships</h2>
-    <div class="home-list">
+    <ul class="exp-list">
       {{- range site.Params.profileMode.internships }}
-      <div class="home-item">
-        <div class="experience-details">
-          {{- if .description }}
-          <p class="experience-description">{{ .description | markdownify }}</p>
+      {{- $item := . }}
+      <li>
+        <strong>{{ .period }}</strong> |
+        {{- with .logo }}
+        <img class="exp-logo" src="{{ . | relURL }}" alt="{{ $item.logo_alt | default "" }}">
+        {{- end }}
+        <a href="{{ .url }}" target="_blank" rel="noopener">{{ .organization }}</a>{{- with .team }}, {{ . }}{{ end }}.
+        {{- with .details }}
+        <ul class="exp-sub">
+          {{- range . }}
+          <li>{{ . | markdownify }}</li>
           {{- end }}
-        </div>
-        <div class="experience-period">{{ .period }}</div>
-      </div>
+        </ul>
+        {{- end }}
+      </li>
       {{- end }}
-    </div>
+    </ul>
   </section>
   {{- end }}
 
