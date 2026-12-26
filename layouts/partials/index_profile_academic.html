@@ -138,7 +138,7 @@
         {{- with .details }}
         <ul class="exp-sub">
           {{- range . }}
-          <li>{{ . | markdownify }}</li>
+          <li>{{ . | markdownify | replaceRE "\\s+</a>" "</a>" | safeHTML }}</li>
           {{- end }}
         </ul>
         {{- end }}
@@ -163,7 +163,7 @@
         {{- with .details }}
         <ul class="exp-sub">
           {{- range . }}
-          <li>{{ . | markdownify }}</li>
+          <li>{{ . | markdownify | replaceRE "\\s+</a>" "</a>" | safeHTML }}</li>
           {{- end }}
         </ul>
         {{- end }}
