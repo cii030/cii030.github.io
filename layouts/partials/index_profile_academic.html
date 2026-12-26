@@ -155,11 +155,13 @@
       {{- range site.Params.profileMode.internships }}
       {{- $item := . }}
       <li>
-        <strong>{{ .period }}</strong> |
+        {{- with .period }}
+        <strong>{{ . }}</strong> |
+        {{- end }}
         {{- with .logo }}
         <img class="exp-logo" src="{{ . | relURL }}" alt="{{ $item.logo_alt | default "" }}">
         {{- end }}
-        <a href="{{ .url }}" target="_blank" rel="noopener">{{ .organization }}</a>{{- with .team }}, {{ . }}{{ end }}.
+        <a href="{{ .url }}" target="_blank" rel="noopener">{{ .organization }}</a>{{- with .team }}, {{ with $item.team_logo }}<img class="exp-logo" src="{{ . | relURL }}" alt="{{ $item.team_logo_alt | default "" }}"> {{ end }}{{ . }}{{ end }}.
         {{- with .details }}
         <ul class="exp-sub">
           {{- range . }}
