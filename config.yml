@@ -60,7 +60,7 @@ params:
         url: "https://www.iflytek.com/"
         logo: "images/logos/iflytek.png"
         logo_alt: "iFLYTEK logo"
-        team: "SuperBrain"
+        team: "Super-Brain Group"
         team_logo: "images/logos/spark.svg"
         team_logo_alt: "iFLYTEK Spark logo"
         details:
