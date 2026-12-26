@@ -44,6 +44,17 @@ params:
         details:
           - "**B.Eng.**, School of Future Science and Engineering. Advisor: Peng Tao."
     internships:
+      - period: "Dec. 2026 – Present"
+        organization: "Alibaba"
+        url: "https://www.alibabagroup.com/"
+        logo: "images/logos/alibaba.png"
+        logo_alt: "Alibaba logo"
+        team: "Qwen Business Unit"
+        team_logo: "images/logos/qwen.png"
+        team_logo_alt: "Qwen logo"
+        details:
+          - "**Foundation LLM Intern**. I work on long-horizon agentic tasks, including building a personal agent benchmark and automating rubric-based evaluation."
+          - "Mentor: Changlong Li."
       - period: "Nov. 2024 – Dec. 2026"
         organization: "iFLYTEK"
         url: "https://www.iflytek.com/"
@@ -55,15 +66,6 @@ params:
         details:
           - "**Research Intern**, Hefei. I work on LLM post-training."
           - "Mentor: [Zhenrong Zhang](https://scholar.google.com/citations?user=1PQFwPAAAAAJ&hl=zh-CN)."
-      - organization: "Alibaba"
-        url: "https://www.alibabagroup.com/"
-        logo: "images/logos/alibaba.png"
-        logo_alt: "Alibaba logo"
-        team: "Qwen Business Unit"
-        team_logo: "images/logos/qwen.png"
-        team_logo_alt: "Qwen logo"
-        details:
-          - "**Foundation LLM Intern**."
     awards:
       - year: "2025"
         name: "Soochow University Outstanding Graduate"
