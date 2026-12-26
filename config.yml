@@ -7,7 +7,8 @@ params:
   env: production
   description: "Fei Wu is an M.S. student at USTC researching LLM reasoning, agentic reinforcement learning, and post-training."
   author: "Fei Wu"
-  defaultTheme: auto
+  defaultTheme: light
+  disableThemeToggle: true
   displayFullLangName: true
   ShowBreadCrumbs: true
   ShowCodeCopyButtons: true
